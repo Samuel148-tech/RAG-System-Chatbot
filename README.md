@@ -131,9 +131,11 @@ Navigate to: http://localhost:8000
 npm install -g @railway/cli
 
 # Login and deploy
+
 railway login
 railway up
-```
-
+``` 
 Set environment variable `OPENROUTER_API_KEY` in Railway dashboard.
 Upload the `data/` folder contents (pre-processed) as part of the image or use Railway volumes.
+## Loom link 
+https://www.loom.com/share/e2316bff24624b779a979dc257ef9495
