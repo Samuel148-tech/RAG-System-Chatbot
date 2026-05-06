@@ -1,3 +1,6 @@
+<img width="1907" height="855" alt="Screenshot 2026-05-06 163013" src="https://github.com/user-attachments/assets/af41a473-a0a3-402f-b909-61327f1fd230" />
+<img width="1917" height="864" alt="Screenshot 2026-05-06 162920" src="https://github.com/user-attachments/assets/9925bc10-0d7e-42f0-8271-de129443f5b4" />
+<img width="1918" height="867" alt="Screenshot 2026-05-06 163032" src="https://github.com/user-attachments/assets/1a972f47-84ba-4f4e-8240-d884418e167c" />
 # RAG Conversation Analyst
 
 A full-stack RAG (Retrieval-Augmented Generation) chatbot that processes 1,000 real conversations (~17,000 messages), builds topic checkpoints, extracts a user persona, and answers questions via a premium chat UI.
